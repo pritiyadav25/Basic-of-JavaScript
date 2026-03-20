@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="parent">
+        <h1>Love Calculator</h1>
+        <form>
+            <label for="boy"></label>
+        <input type="text" id="boy" name="boy" required>
+        <br><br>
+        <label for="girl"></label>
+        <input type="text" id="girl" name="girl" required>
+        <br> <br>
+        <button type="submit">Calculate</button>
+
+        
+
+        </form>
+        <h2>Result:</h2>
+    </div>
+    
+</body>
+<script>
+    const form=document.querySelector("form")
+    form.addEventListener('submit',(e)=>{
+        e.preventDefault();
+        const boy=document.getElementById("boy")
+        const girl=document.getElementById("girl")
+        const length1=boy.value.length;
+        const length2=girl.value.length;
+        const Result=Math.pow(length1+length2,3)%101;
+        document.querySelector('h2').textContent=`Result: ${Result}`;
+
+    })
+
+
+
+
+
+</script>
+</html>

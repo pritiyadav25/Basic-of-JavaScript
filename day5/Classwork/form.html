@@ -1,0 +1,66 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation </title>
+</head>
+<body>
+    <form onsubmit="return Validationform()">
+        Name :<input type="text" name="name" id="name"><small id="nameerr"></small> <br>
+        Email: <input type="email" name="email" id="email"><br>
+        Number: <input type="number" name="number" id="number"><br>
+        Password : <input type="password" name="password" id="password"><br>
+        Gender: 
+        <input type="radio" name="Gender" id="male">Male
+        <input type="radio" name="Gender" id="female">Female
+        <input type="radio" name="Gender" id="other">Others <br>
+
+        Hobbies:
+        <input type="checkbox" name="" id="hobby" value="Reading"> Reading
+        <input type="checkbox" name="" id="hobby" value="Reading"> Singing
+        <input type="checkbox" name="" id="hobby" value="Reading"> Badmintion<br>
+         Country:
+        <select id="Country">
+            <option value="">---Select Country---</option>
+            <option value="India">India</option>
+             <option value="us">US</option>
+              <option value="UK">UK</option>
+            
+            
+        </select> <br>
+        Message:<br>
+        <textarea id="msg" rows="4" cols="30"></textarea> <br
+         type="Message" value="Message">
+         <button type=" submit" > submit</button>
+        <script>
+            function Validationform(){
+                alert("Runnig");
+                let myName=document.getElementById("name").value.trim();
+                alert(myName);
+                let password=document.getElementById("password").value.trim();
+                let email=document.getElementById("email").value.trim();
+                let number=document.getElementById("number").value.trim();
+                let gen=document.querySelector('input[name="gen"]:checked');
+                let hobby=document.querySelector('input[name="hobby"]:checked');
+                let country=document.getElementById("country");
+                let msg=document.getElementById("msg").value.trim();
+                if(name==""){
+                    alert("enter your name")
+                    document.getElementById("nameerr").innerTex="Enter your name"
+                    return false;
+
+                }
+                
+
+            }
+
+        </script>
+
+
+
+
+    </form>
+    
+</body>
+</html>

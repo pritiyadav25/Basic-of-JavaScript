@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Form Validation</h1>
+    <form action="f.html" onsubmit=" return data()">
+
+        <label for="fname">First name</label>
+        <input type="text" name="name" placeholder="first name" id="fname"><br><br>
+
+        <label for="lname">Last name</label>
+        <input type="text" name="name" placeholder="Last name" id="lname"><br><br>
+
+
+        <label for="pswd">password</label>
+        <input type="password" name="password" placeholder="your paswd" id="pswd"><br><br>
+
+
+
+
+        <label for="phno">Confirm password</label>
+        <input type="password" name="password" placeholder="Confirmyour password" id="cfpswd"><br><br>
+
+
+        <label for="phno">Phone Number</label>
+        <input type="number" name="number" placeholder="your number" id="phno"><br><br>
+
+        <label for="email">email</label>
+        <input type="email" name="email" placeholder="your email" id="email"><br><br><br>
+        <button type="submit" id="btn">Submit</button>
+
+    </form>
+
+
+</body>
+<script>
+    function data() {
+        const a = document.getElementById('fname').value;
+        const b = document.getElementById('lname').value;
+        const c = document.getElementById('pswd').value;
+        const d = document.getElementById('cfpswd').value;
+        const e = document.getElementById('phno').value;
+        const f = document.getElementById('email').value;
+
+
+
+        if (a == "" || b == "" || c == "" || d == "" || e == "" || f == "") {
+            alert("All field must be field");
+            return false;
+
+        }
+
+        else if(c!=d)
+        {
+            alert("password must be same ")
+            return false;
+
+        }
+        else if(e.length<10|| e.length>10){
+            alert("Phone Number must be of 10 digit")
+            return false
+        }
+        else {
+            true;
+        }
+
+
+    }
+
+
+</script>
+
+</html>
